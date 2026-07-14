@@ -1,0 +1,1 @@
+Guide: https://ivan-enzhaev.github.io/tutorials/sdl3-renderer/mingw/setting-up-sdl3-mingw
